@@ -1,1 +1,0 @@
-import './tencent/index.js'
